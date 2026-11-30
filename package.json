@@ -13,6 +13,7 @@
     "deploy:vinext": "vinext-cloudflare deploy"
   },
   "dependencies": {
+    "@creem_io/nextjs": "^0.7.0",
     "@vinext/cloudflare": "^1.5.0",
     "next": "16.4.6",
     "react": "^19.3.1",
